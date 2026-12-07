@@ -168,6 +168,9 @@ App-Commander is built with modern technologies and best practices:
 *   **Composable Preview:**
     *   Provide previews for all screens and composables.
 
+## Urgent TODOs
+- Reactivate detekt (old release "1.23.8" is not compatible with kotlin). Any help?
+
 ## 👷Next ideas
 - JSON-editor
 - Create a demo app for Android
