@@ -50,8 +50,12 @@ buildConfig {
 	packageName(mainPackage)
 	buildConfigField(
 		name = "MAIN_VERSION",
-		value = (if (isRelease) mainVersion else "6.7.8").also {
-			println("Applied version: $it")
+		value = if (isRelease) {
+			println("Applied release version: $mainVersion")
+			mainVersion
+		} else {
+			println("Applied debug version: 6.7.8")
+			"6.7.8"
 		},
 	)
 }
