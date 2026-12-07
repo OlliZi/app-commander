@@ -1,3 +1,4 @@
+import org.jetbrains.compose.desktop.application.dsl.AotMode
 import org.jetbrains.compose.desktop.application.dsl.TargetFormat
 
 plugins {
@@ -18,6 +19,13 @@ dependencies {
 
 compose.desktop {
 	application {
+		// kotlinlang.org/docs/multiplatform/whats-new-compose-113.html#faster-desktop-startup-with-appcds-or-aot
+		buildTypes.release.aot {
+			mode = AotMode.AotPrebuild
+			// Enables AOT logging
+			logging = true
+		}
+
 		mainClass = "${rootProject.ext["mainPackage"]}.launch.DesktopAppKt"
 
 		nativeDistributions {

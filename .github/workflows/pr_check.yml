@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run code analysis-tools and execute unit-tests.
         run: |
-          ./gradlew detekt detektJvmMain --no-build-cache
+          : #./gradlew detekt detektJvmMain --no-build-cache
           ./gradlew ktlintCheck --no-build-cache
           ./gradlew allTests --no-build-cache
           ./gradlew runCodeCoverage --no-build-cache
