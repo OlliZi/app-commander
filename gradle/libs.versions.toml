@@ -12,7 +12,7 @@ koin = "4.2.2"
 koin-plugin = "1.2.3"
 detekt = "1.23.8"
 compose-icons = "1.1.1"
-ktlintGradle = "14.2.0"
+ktlintGradle = "15.0.1"
 
 json = "1.13.0"
 kover = "0.9.11"
